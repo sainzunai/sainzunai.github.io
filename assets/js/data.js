@@ -185,6 +185,15 @@ const PORTFOLIO = {
   // publicaciones (url opcional)
   publications: [
     {
+      title: "Los ojos, una ventana al cerebro: lo que la visión puede contarnos sobre el alzhéimer y el párkinson",
+      venue: {
+        es: "Fundación Muy Interesante (artículo de divulgación sobre BegiBrainTool)",
+        en: "Fundación Muy Interesante (outreach article on BegiBrainTool, in Spanish)"
+      },
+      date: "2026",
+      url: "https://www.fundacionmuyinteresante.org/los-ojos-una-ventana-al-cerebro-lo-que-la-vision-puede-contarnos-sobre-el-alzheimer-y-el-parkinson.html"
+    },
+    {
       title: "Amygdala Neurodegeneration: A Key Driver of Visual Dysfunction in Parkinson's Disease",
       venue: "Annals of Clinical and Translational Neurology",
       date: "2025",
@@ -300,7 +309,8 @@ const PORTFOLIO = {
       },
       links: [
         { label: { es: "Código en GitHub", en: "Code on GitHub" }, url: "https://github.com/compneurobilbao/begibraintool", icon: "logo-github" },
-        { label: { es: "Póster AAIC 2025 en ResearchGate", en: "AAIC 2025 poster on ResearchGate" }, url: "https://www.researchgate.net/publication/399070215_BegiBrainTool_An_Open-Source_Toolbox_for_Evaluation_of_Visual_Function_in_Alzheimer's_Disease", icon: "document-text-outline" }
+        { label: { es: "Póster AAIC 2025 en ResearchGate", en: "AAIC 2025 poster on ResearchGate" }, url: "https://www.researchgate.net/publication/399070215_BegiBrainTool_An_Open-Source_Toolbox_for_Evaluation_of_Visual_Function_in_Alzheimer's_Disease", icon: "document-text-outline" },
+        { label: { es: "Artículo en Fundación Muy Interesante", en: "Article in Fundación Muy Interesante (in Spanish)" }, url: "https://www.fundacionmuyinteresante.org/los-ojos-una-ventana-al-cerebro-lo-que-la-vision-puede-contarnos-sobre-el-alzheimer-y-el-parkinson.html", icon: "newspaper-outline" }
       ],
       photos: [
         { src: "01.jpg", caption: { es: "Puesto de evaluación: eye-tracker, mentonera y pantalla de estímulos", en: "Assessment setup: eye-tracker, chin rest and stimulus screen" } },
