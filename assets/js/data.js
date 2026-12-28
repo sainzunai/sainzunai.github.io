@@ -78,7 +78,8 @@ const PORTFOLIO = {
       },
       photos: [
         { src: "01.jpg", caption: { es: "Visita de estudiantes del máster MDIT al IIS Biobizkaia", en: "Visit of MDIT master's students to IIS Biobizkaia" } },
-        { src: "02.jpg", caption: { es: "«De la señal biológica al circuito», mi artículo en Deusto Ingeniería n.º 27 sobre el proyecto de Electrónica Analógica", en: "“De la señal biológica al circuito” (From biological signal to circuit), my article in Deusto Ingeniería no. 27 on the Analog Electronics project" } }
+        { src: "02.jpg", caption: { es: "«De la señal biológica al circuito», mi artículo en Deusto Ingeniería n.º 27 sobre el proyecto de Electrónica Analógica", en: "“De la señal biológica al circuito” (From biological signal to circuit), my article in Deusto Ingeniería no. 27 on the Analog Electronics project" } },
+        { src: "03.jpg", caption: { es: "Clase sobre transistores JFET y MOSFET", en: "Class on JFET and MOSFET transistors" } }
       ]
     },
     {
@@ -446,6 +447,29 @@ const PORTFOLIO = {
         { src: "03.jpg", caption: { es: "Recién salidos de la impresora", en: "Fresh off the printer" } },
         { src: "04.jpg", caption: { es: "Dando el acabado a mano", en: "Finishing them by hand" } },
         { src: "05.jpg", caption: { es: "Llavero terminado", en: "A finished keychain" } }
+      ]
+    },
+    {
+      id: "moldes-turron",
+      title: { es: "Moldes de silicona para turrones", en: "Silicone molds for turrón" },
+      categories: ["Personal"],
+      date: "2026",
+      last: true,
+      icon: "cube-outline",
+      summary: {
+        es: "Ayudo a mi madre en repostería con moldes de silicona a medida para sus turrones, diseñados e impresos en 3D por mí.",
+        en: "I help my mother with her baking by making custom silicone molds for her turrón (Spanish nougat), which I design and 3D print."
+      },
+      text: {
+        es: "En casa ayudo a mi madre con la repostería haciéndole moldes de silicona personalizados para sus turrones, con un nombre grabado en cada onza.\n\nDiseño en 3D un molde y su contramolde, los imprimo y cuelo entre los dos silicona apta para alimentos. Cuando cura, queda un molde flexible y reutilizable del que el turrón sale con las onzas y las letras marcadas.",
+        en: "At home I help my mother with her baking by making custom silicone molds for her turrón (Spanish nougat), with a name engraved on every piece.\n\nI design a mold and its counter-mold in 3D, print them and cast food-grade silicone between the two. Once it cures, the result is a flexible, reusable mold that gives the turrón its break-apart pieces and lettering."
+      },
+      photos: [
+        { src: "01.jpg", caption: { es: "El turrón terminado, con el nombre en cada onza", en: "The finished turrón, with the name on every piece" } },
+        { src: "02.jpg", caption: { es: "El molde de silicona, recién desmoldado", en: "The silicone mold, just demolded" } },
+        { src: "04.jpg", caption: { es: "Pesando la silicona, junto a las piezas impresas en 3D", en: "Weighing the silicone, next to the 3D-printed parts" } },
+        { src: "03.jpg", caption: { es: "Vertiendo la silicona en el contramolde", en: "Pouring the silicone into the counter-mold" } },
+        { src: "05.jpg", caption: { es: "Molde cerrado con pinzas mientras cura la silicona", en: "The mold clamped shut while the silicone cures" } }
       ]
     },
     {
