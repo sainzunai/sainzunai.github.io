@@ -37,9 +37,9 @@ const I18N_HTML_EN = {
   "nav.contact": "Contact",
 
   "about.title": "About me",
-  "about.p1": "I am an Industrial Electronics and Automation Engineer and a Computer Engineer (double degree) from the University of Deusto, with a Master's in Computing and Intelligent Systems. I work across hardware and software: from designing a PCB or the 3D-printed enclosure of a sensor to training machine learning models and building data analysis pipelines.",
-  "about.p2": "I am currently an R&D engineer in the Computational Neuroimaging Group at IIS Biobizkaia, where I apply neuromorphic technology and eye-tracking to the detection and rehabilitation of Alzheimer's and Parkinson's, and I am doing my PhD in Neuroscience at the University of the Basque Country (EHU). I am also an adjunct lecturer at the University of Deusto, where I teach Analog Electronics, Electronic Technology and the Biosensors and Medical Physics module of the MDIT master's program, and supervise bachelor's theses.",
-  "about.p3": "Outside the lab I like making things with my hands: I 3D print, look after a vegetable garden in my village, help my mother with her baking by making custom silicone molds for her turrón (Spanish nougat), and enjoy photography and video editing, all self-taught.",
+  "about.p1": "I am an <strong>Industrial Electronics and Automation Engineer and a Computer Engineer</strong> (double degree) from the University of Deusto, with a Master's in Computing and Intelligent Systems. I work <strong>across hardware and software</strong>: from designing a PCB or the 3D-printed enclosure of a sensor to training machine learning models and building data analysis pipelines.",
+  "about.p2": "I am currently an <strong>R&amp;D engineer</strong> in the Computational Neuroimaging Group at <strong>IIS Biobizkaia</strong>, where I apply <strong>neuromorphic technology and eye-tracking</strong> to the detection and rehabilitation of <strong>Alzheimer's and Parkinson's</strong>, and I am doing my <strong>PhD in Neuroscience</strong> at the University of the Basque Country (EHU). I am also an <strong>adjunct lecturer at the University of Deusto</strong>, where I teach Analog Electronics, Electronic Technology and the Biosensors and Medical Physics module of the MDIT master's program, and supervise bachelor's theses.",
+  "about.p3": "Outside the lab I like <strong>making things with my hands</strong>: I 3D print, look after a vegetable garden in my village, help my mother with her baking by making custom silicone molds for her turrón (Spanish nougat), and enjoy photography and video editing, all self-taught.",
 
   "services.title": "What I do",
   "services.neuro.title": "Neurotechnology and research",
@@ -99,8 +99,8 @@ const I18N_HTML_EN = {
 
 // textos que genera script.js
 const I18N_UI = {
-  es: { all: "Todos", photosSoon: "Fotos próximamente", video: "Vídeo", photo: "Foto" },
-  en: { all: "All", photosSoon: "Photos coming soon", video: "Video", photo: "Photo" }
+  es: { all: "Todos", photosSoon: "Fotos próximamente", video: "Vídeo", photo: "Foto", stageProjects: "Acceso directo a mis proyectos" },
+  en: { all: "All", photosSoon: "Photos coming soon", video: "Video", photo: "Photo", stageProjects: "Shortcut to my projects" }
 };
 
 // categorías de proyectos y etiquetas de hitos de data.js
@@ -170,7 +170,7 @@ const applyStaticTexts = function () {
 
     const english = I18N_HTML_EN[el.dataset.i18n];
 
-    if (lang === "en" && english !== undefined) el.textContent = english;
+    if (lang === "en" && english !== undefined) el.innerHTML = english;
     else el.innerHTML = originalTexts.get(el);
   }
 

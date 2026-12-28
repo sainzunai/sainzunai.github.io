@@ -207,6 +207,21 @@ const renderProjects = function () {
 
 
 
+// links with a round photo to the projects of a stage; they open on the same page, so closing comes back to it
+const projectLinksHTML = function (ids, page) {
+  const links = (ids || []).filter(id => entries[id]).map(id => {
+    const { item } = entries[id];
+    const cover = coverOf(mediaOf(id));
+    const picture = cover ? `<img src="${cover.thumb}" alt="" loading="lazy">` : `<ion-icon name="${iconOf(id)}"></ion-icon>`;
+
+    return `<li><a href="#${page}/${item.id}" class="project-link">${picture}${escapeHTML(tr(item.shortTitle || item.title))}</a></li>`;
+  }).join("");
+
+  return links ? `
+      <p class="project-links-title">${escapeHTML(ui("stageProjects"))}</p>
+      <ul class="project-links">${links}</ul>` : "";
+}
+
 // timelines (experience and education)
 const timelineItemHTML = function (item, page) {
   const media = mediaOf(item.id);
@@ -236,6 +251,8 @@ const timelineItemHTML = function (item, page) {
       ${item.text ? `<p class="timeline-text">${escapeHTML(tr(item.text))}</p>` : ""}
 
       ${gallery ? `<div class="timeline-photos">${gallery}</div>` : ""}
+
+      ${projectLinksHTML(item.projects, page)}
 
     </li>`;
 }

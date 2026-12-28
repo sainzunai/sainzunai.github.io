@@ -33,6 +33,11 @@
  * - Un .mp4 guardado en la carpeta del elemento (que pese poco, idealmente < 15 MB):
  *     videos: [{ src: "demo.mp4", poster: "01.jpg", caption: "Demo" }]
  *
+ * PROYECTOS DE UNA ETAPA
+ * - En experiencia o formación, "projects" pone enlaces con foto a esos proyectos, por su id:
+ *     projects: ["mucsi-nlp", "mucsi-rl"]
+ *   Se muestra el "shortTitle" del proyecto o, si no tiene, su "title".
+ *
  * ICONOS: nombres de https://ionic.io/ionicons (versión 5)
  */
 
@@ -162,7 +167,8 @@ const PORTFOLIO = {
       id: "master",
       title: { es: "Máster Universitario en Computación y Sistemas Inteligentes", en: "Master's Degree in Computing and Intelligent Systems" },
       org: { es: "Universidad de Deusto", en: "University of Deusto" },
-      date: "2022 — 2023"
+      date: "2022 — 2023",
+      projects: ["mucsi-nlp", "mucsi-rl", "mucsi-vision"]
     },
     {
       id: "doble-grado",
@@ -173,11 +179,7 @@ const PORTFOLIO = {
         es: "Matrículas de Honor en Introducción a Computadores, Programación III, Microprocesadores e Ingeniería Web. Trabajo de Fin de Grado: «Diseño, implementación y validación de una solución tecnológica sensorizada con espectroscopía de infrarrojo cercano para control de alérgenos» (calificaciones de 9,6 y 9,7).",
         en: "Highest honors (Matrícula de Honor) in Introduction to Computers, Programming III, Microprocessors and Web Engineering. Bachelor's thesis: “Design, implementation and validation of a sensor-based technological solution using near-infrared spectroscopy for allergen control” (graded 9.6 and 9.7 out of 10)."
       },
-      photos: [
-        { src: "proyectos/universidad/01.jpg", caption: { es: "Vehículo controlado con FPGA (2021)", en: "FPGA-controlled vehicle (2021)" } },
-        { src: "proyectos/universidad/02.jpg", caption: { es: "Prácticas de robótica industrial (2020)", en: "Industrial robotics lab (2020)" } },
-        { src: "proyectos/universidad/03.jpg", caption: { es: "Prácticas de sistemas de control (curso 2019-2020)", en: "Control systems lab (2019-2020 academic year)" } }
-      ]
+      projects: ["detector-gluten", "moto-team", "drone-team", "monster-poker", "universidad"]
     }
   ],
 
@@ -260,12 +262,15 @@ const PORTFOLIO = {
         { src: "05.jpg", caption: { es: "Presentación de la moto", en: "Presenting the bike" } },
         { src: "06.jpg", caption: { es: "Montaje en el taller (2019)", en: "Assembly in the workshop (2019)" } },
         { src: "07.jpg", caption: { es: "El chasis durante la construcción (2021)", en: "The chassis during construction (2021)" } },
-        { src: "08.jpg", caption: { es: "Pruebas en el campus (2019)", en: "Testing on campus (2019)" } }
+        { src: "08.jpg", caption: { es: "Pruebas en el campus (2019)", en: "Testing on campus (2019)" } },
+        { src: "09.jpg", caption: { es: "El equipo con la moto de 2019", en: "The team with the 2019 bike" } },
+        { src: "10.jpg", caption: { es: "La moto expuesta en ForoTech, en la Universidad de Deusto (2020)", en: "The bike on display at ForoTech, University of Deusto (2020)" } }
       ]
     },
     {
       id: "detector-gluten",
       title: { es: "Detector portátil de gluten por espectroscopía NIR", en: "Portable gluten detector using NIR spectroscopy" },
+      shortTitle: { es: "Detector de gluten (TFG)", en: "Gluten detector (bachelor's thesis)" },
       categories: ["Electrónica", "Investigación"],
       date: "2021 — 2022",
       icon: "flask-outline",
@@ -410,6 +415,7 @@ const PORTFOLIO = {
     {
       id: "mucsi-nlp",
       title: { es: "Textos sobre salud mental con deep learning y NLP", en: "Mental health texts with deep learning and NLP" },
+      shortTitle: { es: "NLP y salud mental", en: "NLP and mental health" },
       categories: ["Universidad", "Software"],
       date: "2023",
       icon: "chatbubbles-outline",
@@ -434,6 +440,7 @@ const PORTFOLIO = {
     {
       id: "mucsi-rl",
       title: { es: "Agentes con aprendizaje por refuerzo en MiniGrid", en: "Reinforcement learning agents in MiniGrid" },
+      shortTitle: { es: "Aprendizaje por refuerzo", en: "Reinforcement learning" },
       categories: ["Universidad", "Software"],
       date: "2022 — 2023",
       icon: "game-controller-outline",
@@ -458,6 +465,7 @@ const PORTFOLIO = {
     {
       id: "mucsi-vision",
       title: { es: "AI-therm · Termografía de lesiones de la piel", en: "AI-therm · Thermal imaging of skin lesions" },
+      shortTitle: { es: "AI-therm (visión)", en: "AI-therm (vision)" },
       categories: ["Universidad", "Electrónica", "Software"],
       date: "2022 — 2023",
       icon: "thermometer-outline",
@@ -473,6 +481,8 @@ const PORTFOLIO = {
         { label: { es: "Código en GitHub", en: "Code on GitHub" }, url: "https://github.com/sainzunai/MUCSI_proyecto_vision", icon: "logo-github" }
       ],
       photos: [
+        { src: "03.jpg", caption: { es: "La carcasa impresa en 3D, con la cámara térmica y la cámara USB (dic 2022)", en: "The 3D-printed enclosure, with the thermal camera and the USB camera (Dec 2022)" } },
+        { src: "04.jpg", caption: { es: "Montaje de las cámaras dentro de la carcasa", en: "Fitting the cameras inside the enclosure" } },
         { src: "01.jpg", caption: { es: "Despiece de la carcasa para las dos cámaras", en: "Exploded view of the enclosure for the two cameras" } },
         { src: "02.jpg", caption: { es: "Planos de la carcasa montada", en: "Drawings of the assembled enclosure" } }
       ]
@@ -493,13 +503,18 @@ const PORTFOLIO = {
       },
       photos: [
         { src: "01.jpg", caption: { es: "Vehículo controlado con FPGA (2021)", en: "FPGA-controlled vehicle (2021)" } },
+        { src: "04.jpg", caption: { es: "El vehículo con la FPGA y el sensor de ultrasonidos", en: "The vehicle with its FPGA and ultrasonic sensor" } },
+        { src: "05.jpg", caption: { es: "Interior del vehículo: motores, servo y conexiones", en: "Inside the vehicle: motors, servo and wiring" } },
         { src: "02.jpg", caption: { es: "Prácticas de robótica industrial (2020)", en: "Industrial robotics lab (2020)" } },
+        { src: "06.jpg", caption: { es: "Robot industrial con cinta transportadora (2020)", en: "Industrial robot with a conveyor belt (2020)" } },
+        { src: "07.jpg", caption: { es: "Prácticas con motores eléctricos (2020)", en: "Electric motors lab (2020)" } },
         { src: "03.jpg", caption: { es: "Prácticas de sistemas de control (curso 2019-2020)", en: "Control systems lab (2019-2020 academic year)" } }
       ]
     },
     {
       id: "monster-poker",
       title: { es: "Monster Poker · Juego de póker en Java", en: "Monster Poker · Poker game in Java" },
+      shortTitle: "Monster Poker",
       categories: ["Universidad", "Software"],
       date: "2018 — 2019",
       icon: "game-controller-outline",
