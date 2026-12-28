@@ -2287,6 +2287,9 @@ main {
 
   article { min-height: 100%; }
 
+  /* Contacto tiene poco contenido: el cuadro se ajusta a él */
+  article.contact { min-height: 0; }
+
 
 
   /**
