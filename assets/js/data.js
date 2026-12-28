@@ -408,6 +408,76 @@ const PORTFOLIO = {
       ]
     },
     {
+      id: "mucsi-nlp",
+      title: { es: "Textos sobre salud mental con deep learning y NLP", en: "Mental health texts with deep learning and NLP" },
+      categories: ["Universidad", "Software"],
+      date: "2023",
+      icon: "chatbubbles-outline",
+      summary: {
+        es: "Modelos BERT, BigBird y GPT-2 que clasifican y generan textos sobre salud mental, con una web y una API que los ponen en uso. Trabajo del máster.",
+        en: "BERT, BigBird and GPT-2 models that classify and generate texts about mental health, with a website and an API to use them. Master's project."
+      },
+      text: {
+        es: "Trabajo en equipo del Máster en Computación y Sistemas Inteligentes (Universidad de Deusto), para las asignaturas de Deep Learning y de minería de texto y procesamiento del lenguaje natural. A partir de un dataset público de mensajes de Reddit, entrenamos clasificadores con BERT y BigBird que relacionan un texto con distintas condiciones de salud mental, y modelos GPT-2 que generan textos asociados a cuatro de ellas.\n\nMi parte principal fue unificar los modelos en una API con Flask, crear la web desde la que se usan e integrar las dos. La aplicación se despliega con Docker. Es un trabajo académico: por la calidad de los datos, descartamos usarlo en terapia.",
+        en: "Team project for the Master's Degree in Computing and Intelligent Systems (University of Deusto), for the Deep Learning and the text mining and natural language processing courses. Using a public dataset of Reddit posts, we trained BERT and BigBird classifiers that link a text to different mental health conditions, and GPT-2 models that generate texts associated with four of them.\n\nMy main part was bringing the models together in a Flask API, building the website used to run them and integrating the two. The application is deployed with Docker. It is an academic project: given the quality of the data, we ruled out using it in therapy."
+      },
+      links: [
+        { label: { es: "Código en GitHub", en: "Code on GitHub" }, url: "https://github.com/sainzunai/MUCSI_proyecto_DL_NLP", icon: "logo-github" }
+      ],
+      photos: [
+        { src: "01.jpg", caption: { es: "Web del modelo generativo, con el selector de modelos", en: "Website of the generative model, with the model selector" } },
+        { src: "02.jpg", caption: { es: "Esquema de los modelos entrenados", en: "Diagram of the trained models" } },
+        { src: "03.jpg", caption: { es: "Web del modelo de clasificación", en: "Website of the classification model" } },
+        { src: "04.jpg", caption: { es: "Componentes de la aplicación: API y web", en: "Application components: API and website" } }
+      ]
+    },
+    {
+      id: "mucsi-rl",
+      title: { es: "Agentes con aprendizaje por refuerzo en MiniGrid", en: "Reinforcement learning agents in MiniGrid" },
+      categories: ["Universidad", "Software"],
+      date: "2022 — 2023",
+      icon: "game-controller-outline",
+      summary: {
+        es: "Agentes que aprenden solos a cruzar lava, abrir puertas y esquivar obstáculos, entrenados de menor a mayor dificultad. Trabajo del máster.",
+        en: "Agents that learn on their own to cross lava, open doors and dodge obstacles, trained from easier to harder maps. Master's project."
+      },
+      text: {
+        es: "Proyecto final, en pareja, de la asignatura de aprendizaje por refuerzo del Máster en Computación y Sistemas Inteligentes (Universidad de Deusto). Entrenamos agentes en los entornos MiniGrid con Stable Baselines3 y curriculum learning: primero aprenden en mapas sencillos y ese conocimiento sirve de base para los difíciles.\n\nComparamos entrenar con y sin esa base, y los algoritmos PPO y DQN. El curriculum learning funcionó muy bien al subir la dificultad dentro de un mismo juego, y peor al cambiar de reglas. PPO resolvió un mapa de cuatro habitaciones que DQN no pudo resolver; el de seis se quedó sin resolver.",
+        en: "Final project, done in pairs, for the reinforcement learning course of the Master's Degree in Computing and Intelligent Systems (University of Deusto). We trained agents in the MiniGrid environments with Stable Baselines3 and curriculum learning: they first learn on simple maps, and that knowledge is the starting point for the harder ones.\n\nWe compared training with and without that starting point, and the PPO and DQN algorithms. Curriculum learning worked very well when raising the difficulty within the same game, and less well when the rules changed. PPO solved a four-room map that DQN could not; the six-room map remained unsolved."
+      },
+      links: [
+        { label: { es: "Código en GitHub", en: "Code on GitHub" }, url: "https://github.com/sainzunai/MUCSI_proyecto_RL", icon: "logo-github" }
+      ],
+      photos: [
+        { src: "01.jpg", caption: { es: "El agente (triángulo rojo) debe llegar a la casilla verde sin tocar la lava", en: "The agent (red triangle) must reach the green square without touching the lava" } },
+        { src: "02.jpg", caption: { es: "Evaluación del agente en un mapa más difícil que el de su entrenamiento", en: "Evaluating the agent on a harder map than the one it was trained on" } },
+        { src: "03.jpg", caption: { es: "Entorno con obstáculos en movimiento", en: "Environment with moving obstacles" } },
+        { src: "04.jpg", caption: { es: "Curvas de entrenamiento en TensorBoard, con tres mapas de dificultad creciente", en: "Training curves in TensorBoard, with three maps of increasing difficulty" } }
+      ]
+    },
+    {
+      id: "mucsi-vision",
+      title: { es: "AI-therm · Termografía de lesiones de la piel", en: "AI-therm · Thermal imaging of skin lesions" },
+      categories: ["Universidad", "Electrónica", "Software"],
+      date: "2022 — 2023",
+      icon: "thermometer-outline",
+      summary: {
+        es: "Sistema con cámara térmica que mide cómo recupera la temperatura una lesión de la piel tras enfriarla, como posible indicador de melanoma. Trabajo del máster.",
+        en: "Thermal camera system that measures how a skin lesion recovers its temperature after cooling, as a possible indicator of melanoma. Master's project."
+      },
+      text: {
+        es: "Trabajo en equipo de visión artificial del Máster en Computación y Sistemas Inteligentes (Universidad de Deusto). Se enfría la zona con una compresa y una cámara infrarroja FLIR Lepton 3.5 registra cómo recupera la temperatura. Varios estudios sugieren que las lesiones cancerosas están algo más calientes que las benignas durante los primeros 45-60 segundos, y esa diferencia es la que se busca medir.\n\nEl sistema combina la cámara térmica con una cámara USB, un sensor de temperatura ambiente y un programa en Python con OpenCV. Las dos cámaras van en una carcasa a medida. Me encargué del diseño completo de la carcasa, en SolidWorks, y de parte de los algoritmos de visión. Es un prototipo académico, no un dispositivo de diagnóstico.",
+        en: "Team computer vision project for the Master's Degree in Computing and Intelligent Systems (University of Deusto). The area is cooled with a compress and a FLIR Lepton 3.5 infrared camera records how it recovers its temperature. Several studies suggest that cancerous lesions are slightly warmer than benign ones during the first 45-60 seconds, and that difference is what the system aims to measure.\n\nThe system combines the thermal camera with a USB camera, an ambient temperature sensor and a Python program using OpenCV. Both cameras are housed in a custom enclosure. I designed the entire enclosure in SolidWorks and developed part of the computer vision algorithms. It is an academic prototype, not a diagnostic device."
+      },
+      links: [
+        { label: { es: "Código en GitHub", en: "Code on GitHub" }, url: "https://github.com/sainzunai/MUCSI_proyecto_vision", icon: "logo-github" }
+      ],
+      photos: [
+        { src: "01.jpg", caption: { es: "Despiece de la carcasa para las dos cámaras", en: "Exploded view of the enclosure for the two cameras" } },
+        { src: "02.jpg", caption: { es: "Planos de la carcasa montada", en: "Drawings of the assembled enclosure" } }
+      ]
+    },
+    {
       id: "universidad",
       title: { es: "Proyectos de clase", en: "Coursework projects" },
       categories: ["Universidad"],
