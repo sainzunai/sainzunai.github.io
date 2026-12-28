@@ -498,6 +498,25 @@ const PORTFOLIO = {
       ]
     },
     {
+      id: "monster-poker",
+      title: { es: "Monster Poker · Juego de póker en Java", en: "Monster Poker · Poker game in Java" },
+      categories: ["Universidad", "Software"],
+      date: "2018 — 2019",
+      icon: "game-controller-outline",
+      summary: {
+        es: "Juego de póker de escritorio en Java, con rivales controlados por el ordenador, cuentas de usuario y base de datos. Trabajo del grado.",
+        en: "Desktop poker game in Java, with computer-controlled opponents, user accounts and a database. Bachelor's project."
+      },
+      text: {
+        es: "Proyecto en pareja de la asignatura Programación III, durante el doble grado en la Universidad de Deusto. Es un juego de póker de escritorio programado en Java, con interfaz gráfica en Swing.\n\nEl programa reparte las cartas, valora las manos (de carta alta a escalera real), gestiona las apuestas y decide quién gana. Se puede jugar contra rivales controlados por el ordenador, con dificultad ajustable, y tiene un modo para varios jugadores que comparte la partida mediante una base de datos SQLite. También incluye registro de usuarios, tutorial y pruebas con JUnit.",
+        en: "Project done in pairs for the Programming III course, during my double degree at the University of Deusto. It is a desktop poker game written in Java, with a Swing graphical interface.\n\nThe program deals the cards, ranks the hands (from high card to royal flush), handles the betting and decides who wins. You can play against computer-controlled opponents with adjustable difficulty, and a multiplayer mode shares the game through an SQLite database. It also includes user registration, a tutorial and JUnit tests."
+      },
+      photos: [
+        { src: "01.jpg", caption: { es: "Primera versión de la mesa de juego (2018)", en: "First version of the game table (2018)" } },
+        { src: "02.jpg", caption: { es: "Boceto a mano de la interfaz", en: "Hand-drawn sketch of the interface" } }
+      ]
+    },
+    {
       id: "cerebros-3d",
       title: { es: "Mini-cerebros impresos en 3D", en: "3D-printed mini brains" },
       categories: ["Personal"],
@@ -565,6 +584,23 @@ const PORTFOLIO = {
 
   // hitos: congresos, premios, programas... (de más reciente a más antiguo)
   milestones: [
+    {
+      id: "mind-2026",
+      title: "MIND 2026",
+      tag: "Congreso",
+      date: "Dic 2026",
+      icon: "eye-outline",
+      text: {
+        es: "Charla «Uses of eye tracking» en el congreso MIND 2026 (Multiscale & Integrative Neuro-physiological Data), celebrado en Bizkaia Aretoa (Bilbao). Expliqué qué es el eye tracking y para qué se usa, dentro y fuera de la ciencia, y presenté BegiBrainTool. También ayudé a difundir el congreso entre los estudiantes de la Universidad de Deusto.",
+        en: "Talk “Uses of eye tracking” at the MIND 2026 conference (Multiscale & Integrative Neuro-physiological Data), held at Bizkaia Aretoa (Bilbao). I explained what eye tracking is and what it is used for, in and outside science, and presented BegiBrainTool. I also helped promote the conference among students at the University of Deusto."
+      },
+      photos: [
+        { src: "01.jpg", caption: { es: "Durante mi charla en MIND 2026", en: "During my talk at MIND 2026" } },
+        { src: "02.jpg", caption: { es: "Inicio de la charla «Uses of eye tracking»", en: "Opening the talk “Uses of eye tracking”" } },
+        { src: "03.jpg", caption: { es: "Usos del eye tracking fuera de la ciencia: marketing, conducción, aviación y comunicación", en: "Uses of eye tracking outside science: marketing, driving, aviation and communication" } },
+        { src: "04.jpg", caption: { es: "Foto de grupo de MIND 2026, con el Guggenheim al fondo", en: "MIND 2026 group photo, with the Guggenheim in the background" } }
+      ]
+    },
     {
       id: "zientzia-astea-2026",
       title: "Zientzia Astea 2026",
